@@ -9,6 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@cosmos-kit/keplr": "^2.17.0",
+    "@cosmos-kit/leap": "^2.17.0",
+    "@cosmos-kit/react": "^2.24.0",
+    "axios": "^1.13.2",
+    "chain-registry": "^2.0.133",
+    "lucide-react": "^0.562.0",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
